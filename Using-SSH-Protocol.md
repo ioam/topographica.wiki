@@ -3,7 +3,7 @@ In some environments the https protocol may not be available. In order to use su
 1. Run `git config --global url."git@github.com:".insteadOf https://github.com/`
 2. Modify your .gitconfig to contain the following lines:
 
-   [url "git@github.com:"]
+     [url "git@github.com:"]
 
            insteadOf = https://github.com/
 
