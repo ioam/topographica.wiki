@@ -5,6 +5,6 @@ In some environments the https protocol may not be available. In order to use su
 
 `[url "git@github.com:"]`
 
-`         insteadOf = https://github.com/`
+`\ \ \ \ \ \ \ \ \ insteadOf = https://github.com/`
 
 In order to use SSH with GitHub you will also have to set up SSH Keys as detailed in [these instructions](https://help.github.com/articles/generating-ssh-keys).
