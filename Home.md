@@ -6,7 +6,7 @@ Welcome to the Topographica Wiki!
 
 [Working with Git Submodules](https://github.com/ioam/topographica/wiki/Working-with-Git-Submodules)
 
-[Using SSH Protocol](https://github.com/ioam/topographica/wiki/Using-SSH-Protocol)
+[Using Git with the SSH Protocol](https://github.com/ioam/topographica/wiki/Using-SSH-Protocol)
 
 [PyPI Packaging](https://github.com/ioam/topographica/wiki/PyPI-Packaging)
 
