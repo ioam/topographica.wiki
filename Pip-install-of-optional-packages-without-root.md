@@ -1,4 +1,3 @@
-
 ## The problem
 
 The *gitinstall.py* script should be able to fetch Topographica's major dependencies for you, even without root access. Behind the scenes, it achieves this by creating a virtualenv for you and calling ```pip install``` appropriately.
