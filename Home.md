@@ -3,8 +3,11 @@ Welcome to the Topographica Wiki!
 ## General
 
 [Installing the Latest Version](https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version)
+
 [Working with Git Submodules](https://github.com/ioam/topographica/wiki/Working-with-Git-Submodules)
+
 [Using SSH Protocol](https://github.com/ioam/topographica/wiki/Using-SSH-Protocol)
+
 [PyPI Packaging](https://github.com/ioam/topographica/wiki/PyPI-Packaging)
 
 ## Issue Tracker
