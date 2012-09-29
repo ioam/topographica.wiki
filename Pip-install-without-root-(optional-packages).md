@@ -26,7 +26,7 @@ If ```pip install X``` fails due to libraries lacking on your system, you will n
 
 ```
 cd hdf5-1.8.9
-./configure --enable-cxx --prefix=<Build PATH>/exports/work/inf_ndtc/s0787336/tools/BUILD/h5lib/
+./configure --enable-cxx --prefix=<Build PATH>
 make install
 ```
 
@@ -39,3 +39,15 @@ export LD_LIBRARY_PATH="<Path to lib folder holding HDF5 libraries>:$LD_LIBRARY_
 
 You run python and now  ```import tables``` should work. Make sure you add this export command to your .bashrc (for example) if you want the change to persist between sessions.
 
+
+<!-- Comments for sqlite3 support (IPython history)
+# For sqlite3 itself
+#./configure --prefix=<Build PATH>
+
+# This builds _sqlite3 into Python
+# ./configure --prefix=<PATH to Python-2.6.4> --includedir=<PATH to sqlite header .h>
+
+# Then lib-dynload needs to be on the PYTHONPATH so that  _sqlite3.so can be found.
+
+# eg: PYTHONPATH="<PATH to Python-2.6.4/lib/python2.6/lib-dynload:$PYTHONPATH" python
+ -->
