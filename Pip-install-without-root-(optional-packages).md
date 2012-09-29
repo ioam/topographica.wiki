@@ -41,11 +41,11 @@ You run python and now  ```import tables``` should work. Make sure you add this 
 
 
 <!-- Comments for sqlite3 support (IPython history)
-# For sqlite3 itself
+# For sqlite3 itself [http://www.sqlite.org/download.html]
 #./configure --prefix=<Build PATH>
 
 # This builds _sqlite3 into Python
-# ./configure --prefix=<PATH to Python-2.6.4> --includedir=<PATH to sqlite header .h>
+# ./configure --prefix=<PATH to Python-2.6.4> --includedir=<PATH to sqlite header>
 
 # Then lib-dynload needs to be on the PYTHONPATH so that  _sqlite3.so can be found.
 
