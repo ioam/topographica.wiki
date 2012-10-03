@@ -1,5 +1,6 @@
-
 The following issues failed to migrate from SourceForge. Please find the original data in the [exported XML](https://github.com/downloads/sf-issues/topographica-migration/topographica_export.xml) and remove each issue below once the item has been added to the tracker as user sf-issues.
+
+To migrate these issues manually, open the XML file and search for the SF id (eg SF #1891285). You should be able to match the issue title and find the content to migrate. Please do this as user ```sf-issues``` and you may wish to open the raw XML in a text editor instead of in your browser. The following [wiki link](https://github.com/ioam/topographica/wiki/Unescaping-SF-Issues) may be useful and you should also consult this page on [markdown syntax](http://github.github.com/github-flavored-markdown/).
 
 ```
 Creating: LISSOM_Opt broken? [bug,fixed] (0 comments) (closed) for SF #1891285
