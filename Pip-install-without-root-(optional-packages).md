@@ -30,11 +30,12 @@ cd hdf5-1.8.9
 make install
 ```
 
-Now activate your topo virtual environment, prepend the path to the library files to the LD_LIBRARY_PATH
-(Posix system) and export it like so:
+Now activate your topo virtual environment, prepend the paths to the appropriate environment variables (Posix systems):
 
 ```
-export LD_LIBRARY_PATH="<Path to lib folder holding HDF5 libraries>:$LD_LIBRARY_PATH"
+export CPATH="<PATH TO INCLUDE (.h files)>:$CPATH"
+export LD_RUN_PATH="<PATH TO LIB (.so files)>:$LD_RUN_PATH"
+export LIBRARY_PATH="<PATH TO LIB (.so files)>:$LIBRARY_PATH"
 ```
 
 You run python and now  ```import tables``` should work. Make sure you add this export command to your .bashrc (for example) if you want the change to persist between sessions.
