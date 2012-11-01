@@ -7,18 +7,18 @@ Add the following lines to your ~/.bashrc, where VENVPATH should be replaced wit
 ```bash
 # User specific aliases and functions
 
-export PATH=$PATH:/VENVPATH/Python-2.6.4/bin
-export PYTHONPATH=/VENVPATH/Python-2.6.4/lib/python2.6/site-packages
-source /VENVPATH/Python-2.6.4/bin/virtualenvwrapper.sh
+export PATH=$PATH:/VENVPATH/Python/bin
+export PYTHONPATH=/VENVPATH/Python/lib/python2.6/site-packages
+source /VENVPATH/Python/bin/virtualenvwrapper.sh
 export WORKON_HOME=/VENVPATH/.virtualenvs
 ```
 
 Then execute the following, again replacing all references to Python 2.6 with the system version:
 
 ```bash
-$ source ~/.bashrc >& /dev/null && mkdir -p /VENVPATH/Python-2.6.4/lib/python2.6/site-packages
-$ easy_install --prefix=/VENVPATH/Python-2.6.4 pip
-$ pip install virtualenvwrapper --install-option="--prefix=/VENVPATH/Python-2.6.4/" && source ~/.bashrc
+$ source ~/.bashrc >& /dev/null && mkdir -p /VENVPATH/Python/lib/python2.6/site-packages
+$ easy_install --prefix=/VENVPATH/Python pip
+$ pip install virtualenvwrapper --install-option="--prefix=/VENVPATH/Python/" && source ~/.bashrc
 
 $ mkvirtualenv --python=python2.6 --no-site-packages topo
 ```
