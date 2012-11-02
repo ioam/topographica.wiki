@@ -1,3 +1,5 @@
+Pillow (a PIL fork) is installed to make sure zlib support is available - we should switch to Pillow in future.
+
 ```
 pip install yolk;
 
@@ -38,5 +40,5 @@ pip install epydoc==3.0.1 ;
 pip install gnuplot-py ;
 pip install scikits.audiolab ;
 pip install http://downloads.sourceforge.net/project/topographica/external-full-history/mlabwrap-1.0.tar.gz ;
-pip install --install-option='--prefix=<PREFIX>' -e git://github.com/PyTables/PyTables.git@v.2.3#egg=tables ;
+pip install tables;
 ```
