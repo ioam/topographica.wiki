@@ -1,11 +1,13 @@
-## Updating Submodules
+Updating Submodules
+___________________
 
-To make sure your submodules are up to date run:
-```
-git submodule update
-```
+To make sure your submodules are up to date run::
 
-## Making commits to submodules
+    git submodule update
+
+
+Making commits to submodules
+____________________________
 
 1. Make your changes to the submodule.
 2. Commit your changes to the submodule.
