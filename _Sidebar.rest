@@ -22,6 +22,7 @@ General
 =======
 
 `Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
+
 SF Issues
 =========
 
