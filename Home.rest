@@ -5,7 +5,7 @@ _______
 
 `Installing the Latest Version <https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version>`_
 
-`Working with Git Submodules <https://github.com/ioam/topographica/wiki/Working-with-Git-Submodules>`_
+`Working with Git <https://github.com/ioam/topographica/wiki/Working-with-Git>`_
 
 `Using SSH Protocol <https://github.com/ioam/topographica/wiki/Using-SSH-Protocol>`_
 
