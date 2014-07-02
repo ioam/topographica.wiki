@@ -7,6 +7,8 @@ Some general notes about the Topographica MPI implementation (Work in Progress):
 
 `Konstantin's report on the MPI implementation <https://www.epcc.ed.ac.uk/sites/default/files/Dissertations/2010-2011/KonstantinKudryavtsev.pdf>`_
 
-`Topographica MPI repository <https://github.com/kkudryavtsev/topo-mpi>`_
+`Konstantin's MPI repository <https://github.com/kkudryavtsev/topo-mpi>`_
+
+`IOAM mirror <https://github.com/ioam/topo-mpi>`_
 
 `Konstantin's MPI blog <http://hyper-graphica.blogspot.co.uk/>`_
