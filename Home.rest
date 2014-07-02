@@ -17,7 +17,7 @@ _______
 
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
-
+`Cython tutorial (WIP) <https://github.com/ioam/topographica/wiki/Cython-tutorial>`_
 
 Issue Tracker
 _____________
