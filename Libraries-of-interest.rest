@@ -1,0 +1,8 @@
+Libraries to investigate
+========================
+
+Libraries that may prove productive when used with Topographica in future. Feel free to add any notes about these libraries as necessary.
+
+Modular toolkit for Data Processing http://mdp-toolkit.sourceforge.net/
+
+HDF5pickle http://pav.iki.fi/software/hdf5pickle/
