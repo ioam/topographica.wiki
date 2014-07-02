@@ -7,7 +7,7 @@ _______
 
 `Working with Git Submodules <https://github.com/ioam/topographica/wiki/Working-with-Git-Submodules>`_
 
-`Using Git with the SSH Protocol <https://github.com/ioam/topographica/wiki/Using-SSH-Protocol>`_
+`Using SSH Protocol <https://github.com/ioam/topographica/wiki/Using-SSH-Protocol>`_
 
 `PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
 
