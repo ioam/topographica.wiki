@@ -15,6 +15,8 @@ _______
 
 `Pip install without root <https://github.com/ioam/topographica/wiki/Pip-install-without-root-(optional-packages)>`_
 
+`Setting up virtualenv in restricted environments <https://github.com/ioam/topographica/wiki/Setting-up-virtualenv>`_
+
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
 
