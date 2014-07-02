@@ -1,5 +1,4 @@
 Welcome to the Topographica Wiki!
-
 `Home <https://github.com/ioam/topographica/wiki>`_
 
 General
@@ -24,6 +23,8 @@ Developer
 `PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
 
 `MPI implementation <https://github.com/ioam/topographica/wiki/MPI-implementation>`_
+
+`IPython Notes <https://github.com/ioam/topographica/wiki/IPython-notes>`_
 
 General
 =======
