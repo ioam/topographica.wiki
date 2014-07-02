@@ -7,8 +7,6 @@ _______
 
 `Working with Git <https://github.com/ioam/topographica/wiki/Working-with-Git>`_
 
-`Using SSH Protocol <https://github.com/ioam/topographica/wiki/Using-SSH-Protocol>`_
-
 `PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
 
 `Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
