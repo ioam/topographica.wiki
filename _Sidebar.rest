@@ -1,12 +1,11 @@
 `Home <https://github.com/ioam/topographica/wiki>`_
 
+Workflow
+========
+
 `Installing the Latest Version <https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version>`_
 
 `Working with Git <https://github.com/ioam/topographica/wiki/Working-with-Git>`_
-
-`PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
-
-`Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
 
 `Pip install without root <https://github.com/ioam/topographica/wiki/Pip-install-without-root-(optional-packages)>`_
 
@@ -14,6 +13,15 @@
 
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
+Developer
+=========
+
+`PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
+
+General
+=======
+
+`Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
 SF Issues
 =========
 
