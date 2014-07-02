@@ -1,4 +1,7 @@
+MPI implementation
+------------------
 
+Some general notes about the Topographica MPI implementation (Work in Progress):
 
 `Konstantin's report on the MPI implementation <https://www.epcc.ed.ac.uk/sites/default/files/Dissertations/2010-2011/KonstantinKudryavtsev.pdf>`_
 
