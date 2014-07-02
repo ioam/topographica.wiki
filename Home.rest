@@ -13,6 +13,8 @@ _______
 
 `Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
 
+`Pip install without root <https://github.com/ioam/topographica/wiki/Pip-install-without-root-(optional-packages)>`_
+
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
 
