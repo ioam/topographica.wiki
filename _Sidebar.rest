@@ -1,3 +1,5 @@
+`Home <https://github.com/ioam/topographica/wiki>`_
+
 `Installing the Latest Version <https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version>`_
 
 `Working with Git Submodules <https://github.com/ioam/topographica/wiki/Working-with-Git-Submodules>`_
