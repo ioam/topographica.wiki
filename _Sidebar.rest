@@ -14,6 +14,14 @@
 
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
+SF Issues
+=========
+
 `Unescaping SF Issues <https://github.com/ioam/topographica/wiki/Unescaping-SF-Issues>`_
 
 `Failed SF Imports <https://github.com/ioam/topographica/wiki/Failed-SF-Tracker-Imports>`_
+
+WIP
+===
+
+`Cython tutorial (WIP) <https://github.com/ioam/topographica/wiki/Cython-tutorial>`_
