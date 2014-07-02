@@ -1,0 +1,8 @@
+IPython notes
+--------------
+
+General notes relating to IPython and IPython Notebook as relates to Topographica.
+
+* Running notebook automatically from the commandline is discussed in `this PR <https://github.com/ipython/ipython/pull/5639>`_.
+
+* HTML sanitization had to be disabled to allow SVG in Markdown cells as discussed `in this issue <https://github.com/ipython/ipython/issues/5532>`_ .
