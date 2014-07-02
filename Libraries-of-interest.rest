@@ -8,3 +8,7 @@ Libraries that may prove productive when used with Topographica in future. Feel 
 `HDF5pickle <http://pav.iki.fi/software/hdf5pickle/>`_ - Create easily interoperable representations of Python objects in HDF5 files.
 
 * First mentioned in `this issue <https://github.com/ioam/topographica/issues/426>`_
+
+`Vistrails <http://www.vistrails.org/index.php/Main_Page>`_ - An open-source scientific workflow and provenance management system.
+
+* See this (closed) `issue <https://github.com/ioam/topographica/issues/486>`_
