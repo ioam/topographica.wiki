@@ -1,5 +1,9 @@
+================
 Working with Git
 ================
+
+Submodules
+----------
 
 Updating Submodules
 ~~~~~~~~~~~~~~~~~~~
@@ -19,7 +23,7 @@ Making commits to submodules
 4. The superproject will register the change to the submodule, which you will then need to commit.
 
 Using the SSH protocol
-~~~~~~~~~~~~~~~~~~~~~~
+----------------------
 
 In some environments the https protocol may not be available. In order to use submodules without changing the .gitmodules file you can do one of the following:
 
