@@ -1,15 +1,13 @@
 Welcome to the Topographica Wiki!
 
-General
-_______
+`Home <https://github.com/ioam/topographica/wiki>`_
+
+Workflow
+========
 
 `Installing the Latest Version <https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version>`_
 
 `Working with Git <https://github.com/ioam/topographica/wiki/Working-with-Git>`_
-
-`PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
-
-`Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
 
 `Pip install without root <https://github.com/ioam/topographica/wiki/Pip-install-without-root-(optional-packages)>`_
 
@@ -17,11 +15,24 @@ _______
 
 `Eddie pip dependencies <https://github.com/ioam/topographica/wiki/Eddie-pip-dependencies>`_
 
-`Cython tutorial (WIP) <https://github.com/ioam/topographica/wiki/Cython-tutorial>`_
+Developer
+=========
 
-Issue Tracker
-_____________
+`PyPI Packaging <https://github.com/ioam/topographica/wiki/PyPI-Packaging>`_
+
+General
+=======
+
+`Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
+
+SF Issues
+=========
 
 `Unescaping SF Issues <https://github.com/ioam/topographica/wiki/Unescaping-SF-Issues>`_
 
 `Failed SF Imports <https://github.com/ioam/topographica/wiki/Failed-SF-Tracker-Imports>`_
+
+WIP
+===
+
+`Cython tutorial (WIP) <https://github.com/ioam/topographica/wiki/Cython-tutorial>`_
