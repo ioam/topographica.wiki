@@ -3,6 +3,8 @@ MPI implementation
 
 Some general notes about the Topographica MPI implementation (Work in Progress):
 
+`GitHub Issue on the subject (closed) <https://github.com/ioam/topographica/issues/368>`_
+
 `Konstantin's report on the MPI implementation <https://www.epcc.ed.ac.uk/sites/default/files/Dissertations/2010-2011/KonstantinKudryavtsev.pdf>`_
 
 `Topographica MPI repository <https://github.com/kkudryavtsev/topo-mpi>`_
