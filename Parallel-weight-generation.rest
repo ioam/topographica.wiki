@@ -97,3 +97,10 @@ Example 2
 
         print np.frombuffer(arrays[0])[:10]
 
+
+Results
+~~~~~~~
+
+*Single-threaded*: 27.4 seconds per loop.
+
+*Parallel*:        13.7 seconds per loop.
