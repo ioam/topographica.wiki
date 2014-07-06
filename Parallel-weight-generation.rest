@@ -241,3 +241,13 @@ Masks
     c
     array([[ 42.,   6.,   9.],
            [ 12.,  15.,  18.]])
+
+Plan
+----
+
+1. Pull out code that computes the shape of the CF (e.g make ``get_bounds`` into a classmethod).
+2. I.e. ``SheetCoordinateSystem(ConnectionField.get_bounds(input_sheet), xdensity, ydensity).shape``
+3. Use these shapes to initialized ``multiprocessing.Array`` instances into two lists: one for mask arrays and one for the weight arrays themselves.
+4. Pull out weight and mask generation into a function to be parallelized, writing to the shared arrays as appropriate.
+5. (Additional wrinkle) ``ConnectionField`` output functions need to be transferred to the pattern.
+6. Change ``ConnectionField`` constructor to accept buffers for the weight and mask arrays.
