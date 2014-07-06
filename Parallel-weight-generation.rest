@@ -217,4 +217,4 @@ Masks
 
 * One issue is that ``ConnectionFields`` have ``self.mask`` and the same mask is used to generate the weight pattern. The simplest solution is probably to pre-compute the masks before the patterns are generated so that they are available during generation (and then they can be set to ``self.mask`` using ``np.frombuffer``).
 
- The problem is that although ``Array`` to ``np.array`` is trivial via the buffer interface, I haven't figured out the inverse yet (``np.array`` to ``Array``).
+* The problem is that although ``Array`` to ``np.array`` is trivial via the buffer interface, I haven't figured   out the inverse yet (``np.array`` to ``Array``).
