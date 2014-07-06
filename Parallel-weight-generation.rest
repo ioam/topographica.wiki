@@ -110,7 +110,7 @@ Results
 Example 3
 ---------
 
-* Now here is the problem - we want to avoid pickling and use shared memory. This means we just want the weights to be computed in parallel but create the ``ConnectionField`` objects normally. Unfortunately, I can't figure out how to get everything to share the same buffer:
+* Now here is the problem - we want to avoid pickling and use shared memory. This means we just want the weights to be computed in parallel but create the ``ConnectionField`` objects normally. Unfortunately, I can't figure out how to get everything to share the same buffer as follows:
 
 .. code:: python
 
@@ -158,3 +158,55 @@ Example 3
 
         print cf_arrays[0].sum(), np.frombuffer(arrays[0]).sum() # 10000, 0.00... WRONG!
 
+
+Example 4
+---------
+
+* The best solution is probably outlined as follows:
+
+.. code:: python
+
+    import external
+    from imagen.random import UniformRandom
+
+    import numpy as np
+    import os
+    from timeit import timeit
+    from multiprocessing import Pool, Array
+
+    size = 1700 # Number of 'CFs'
+    arrays = []
+
+    # Test by switching to np.zeros and checking sum.
+    create_array = np.ones
+
+    # Note, these Arrays must be globally accessible!
+    for i in range(size):
+
+    # Shape computed as per normal inside a CF i.e
+    #        shape = SheetCoordinateSystem(input_sheet_slice.compute_bounds(input_sheet),
+    #                                      xdensity, ydensity).shape
+
+        arrays.append(
+            Array('B', bytearray(create_array((100,100))), lock=False))
+
+
+    def parallel_pattern(i): # Essentially the __init__ of a CF for computing the weights.
+        arr = np.frombuffer(arrays[i]) # Select ith 'CF'
+        reshaped = arr.reshape((100,100))
+        reshaped *= UniformRandom(xdensity=100, ydensity=100)()
+
+
+    if __name__ == '__main__':
+        print "%d 'CFs' allocated in memory. " % len(arrays)
+
+        parallel_fn = parallel_pattern
+
+        parallel = True
+        if parallel:
+            pool = Pool(4)
+            print " %s seconds" % timeit(lambda: pool.map(parallel_fn, range(size)), number=20)
+        else:
+            print "%s seconds" % timeit(lambda: map(parallel_fn, range(size)), number=20)
+
+        print np.frombuffer(arrays[0]).sum() # This is used to set the weights inside the CF quickly...
