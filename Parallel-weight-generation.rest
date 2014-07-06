@@ -52,7 +52,8 @@ Results
 Example 2
 ---------
 
-* Example using imagen patterns:
+* Can we now make it work with imagen patterns? Yup. Here is how:
+
 .. code:: python
 
     import external
@@ -104,3 +105,56 @@ Results
 *Single-threaded*: 27.4 seconds per loop.
 
 *Parallel*:        13.7 seconds per loop.
+
+
+Example 3
+---------
+
+* Now here is the problem - we want to avoid pickling and use shared memory. This means we just want the weights to be computed in parallel but create the ``ConnectionField`` objects normally. Unfortunately, I can't figure out how to get everything to share the same buffer:
+
+.. code:: python
+
+    import external
+    from imagen.random import UniformRandom
+
+    import numpy as np
+    import os
+    from timeit import timeit
+    from multiprocessing import Pool, Array
+
+    size = 1700 # Number of 'CFs'
+    arrays = []
+    cf_arrays = []
+
+
+    # Test by switching to np.zeros and checking sum.
+    create_array = np.ones
+
+    # Note, these Arrays must be globally accessible!
+    for i in range(size):
+        arr = create_array((100,100)) #
+        cf_arrays.append(arr)
+        arrays.append(
+            Array('B', bytearray(arr.data), lock=False))
+
+
+    def parallel_pattern(i):
+        arr = np.frombuffer(arrays[i]) # Select ith 'CF'
+        reshaped = arr.reshape((100,100))
+        reshaped *= UniformRandom(xdensity=100, ydensity=100)()
+
+
+    if __name__ == '__main__':
+        print "%d 'CFs' allocated in memory. " % len(arrays)
+
+        parallel_fn = parallel_pattern
+
+        parallel = True
+        if parallel:
+            pool = Pool(4)
+            print " %s seconds" % timeit(lambda: pool.map(parallel_fn, range(size)), number=20)
+        else:
+            print "%s seconds" % timeit(lambda: map(parallel_fn, range(size)), number=20)
+
+        print cf_arrays[0].sum(), np.frombuffer(arrays[0]).sum() # 10000, 0.00... WRONG!
+
