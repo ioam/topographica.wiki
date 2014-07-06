@@ -184,8 +184,8 @@ Example 4
     for i in range(size):
 
     # Shape computed as per normal inside a CF i.e
-    #        shape = SheetCoordinateSystem(input_sheet_slice.compute_bounds(input_sheet),
-    #                                      xdensity, ydensity).shape
+    #        bounds = input_sheet_slice.compute_bounds(input_sheet)
+    #        shape = SheetCoordinateSystem(bounds, xdensity, ydensity).shape
 
         arrays.append(
             Array('B', bytearray(create_array((100,100))), lock=False))
