@@ -3,7 +3,7 @@ Parallel weight generation
 
 * ``mp.Queue`` is hopeless - pickling time for array transfer dominates so much that the results are **slower** even when using four cores!
 
-* The only approach that can give any speed-up is to used shared-memory Arrays.
+* The only approach that can give any speed-up is to used shared-memory Arrays. In addition, the only way to quickly convert from ``Array`` objects to numpy arrays is to use the buffer interface.
 
 Example 1
 ---------
@@ -53,8 +53,8 @@ Example 2
 ---------
 
 * Example using imagen patterns:
-
 .. code:: python
+
     import external
     from imagen.random import UniformRandom
 
