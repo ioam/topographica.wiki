@@ -9,20 +9,20 @@ Current Situation
 We've discussed our (five!) existing methods for
 keeping track of things to do for IOAM projects:
 
-  1. Issues filed at GitHub (a mix of feature requests, ideas, bugs, and user errors)
-     https://github.com/organizations/ioam/dashboard/issues/repos?direction=desc&state=open
+1. Issues filed at GitHub (a mix of feature requests, ideas, bugs, and user errors)
+   https://github.com/organizations/ioam/dashboard/issues/repos?direction=desc&state=open
 
-  2. Old sf.net issues converted to GitHub issues (also a mix)
-     https://github.com/sf-issues?tab=activity
+2. Old sf.net issues converted to GitHub issues (also a mix)
+   https://github.com/sf-issues?tab=activity
 
-  3. Topographica.org's manual list of big Future Work tasks, mostly outdated:
-     http://ioam.github.io/topographica/Future_Work/index.html
+3. Topographica.org's manual list of big Future Work tasks, mostly outdated:
+   http://ioam.github.io/topographica/Future_Work/index.html
 
-  4. Topographica.org's manual list of detailed tasks, mostly outdated:
-     http://ioam.github.io/topographica/Future_Work/current.html
+4. Topographica.org's manual list of detailed tasks, mostly outdated:
+   http://ioam.github.io/topographica/Future_Work/current.html
 
-  5. Items mentioned on project wikis:
-     https://github.com/ioam/topographica/wiki
+5. Items mentioned on project wikis:
+   https://github.com/ioam/topographica/wiki
 
 Obviously, that's a mess, and is only for historial reasons, not
 because anyone ever thought this was a good way to do things.
@@ -33,26 +33,26 @@ Plan for GitHub Issues and Wiki
 To restore sanity, we decided to keep only 1 and 5, with everything
 sorted as:
 
-  1. Open GitHub issues should be restricted to actual, specific problems
-     that potentially have solutions.  
+1. Open GitHub issues should be restricted to actual, specific problems
+   that potentially have solutions.  
 
-  2. We should try to eliminate the remaining old sf.net issues,
-     either closing them if no longer relevant, or adding information
-     (typically from Chris's email) when the existing information is
-     too terse to evaluate).
+2. We should try to eliminate the remaining old sf.net issues,
+   either closing them if no longer relevant, or adding information
+   (typically from Chris's email) when the existing information is
+   too terse to evaluate).
 
-  3. Most of the Future Work data should move to a suitable section of
-     the wiki, sketching out our future plans for IOAM projects.  (Not
-     sure if this should be IOAM's wiki or Topographica's.)
+3. Most of the Future Work data should move to a suitable section of
+   the wiki, sketching out our future plans for IOAM projects.  (Not
+   sure if this should be IOAM's wiki or Topographica's.)
 
-  4. Most of the "current" tasks should be eliminated, with the rest
-     either promoted to GitHub issues or items on the wiki
+4. Most of the "current" tasks should be eliminated, with the rest
+   either promoted to GitHub issues or items on the wiki
 
-  5. The wiki should include a section for future work items,
-     described not by technical solutions (e.g. "investigate
-     hdf5pickle") but by the problem we need to solve "define an
-     archival snapshot saving format", and only then discussing
-     solutions. 
+5. The wiki should include a section for future work items,
+   described not by technical solutions (e.g. "investigate
+   hdf5pickle") but by the problem we need to solve "define an
+   archival snapshot saving format", and only then discussing
+   solutions. 
 
 If anyone has any objections or suggestions for this plan, let me
 know.   Otherwise, let's all try to gradually implement it.
