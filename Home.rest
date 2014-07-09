@@ -3,7 +3,15 @@ Welcome to the Topographica Wiki! You should start by reading these notes about 
 Status
 ======
 
-Param: |BuildStatus|_ |PyPIVersion|_
+`Buildbot waterfall view <http://doozy.inf.ed.ac.uk:8010/waterfall>`_
+
+Param: |BuildStatusParam|_ |PyPIVersionParam|_
+
+DataViews: |BuildStatusDataViews|_
+
+Imagen: |BuildStatusImagen|_
+
+Lancet: |BuildStatusLancet|_
 
 General
 =======
@@ -56,8 +64,17 @@ Stubs
 
 .. Restructured text definitions
 
-.. |BuildStatus| image:: https://travis-ci.org/ioam/param.svg?branch=master
-.. _BuildStatus: https://travis-ci.org/ioam/param
+.. |BuildStatusParam| image:: https://travis-ci.org/ioam/param.svg?branch=master
+.. _BuildStatusParam: https://travis-ci.org/ioam/param
 
-.. |PyPIVersion| image:: http://img.shields.io/pypi/v/param.svg
-.. _PyPIVersion: https://pypi.python.org/pypi/param
+.. |PyPIVersionParam| image:: http://img.shields.io/pypi/v/param.svg
+.. _PyPIVersionParam: https://pypi.python.org/pypi/param
+
+.. |BuildStatusDataViews| image:: https://travis-ci.org/ioam/dataviews.svg?branch=master
+.. _BuildStatusDataViews: https://travis-ci.org/ioam/dataviews
+
+.. |BuildStatusImaGen| image:: https://travis-ci.org/ioam/imagen.svg?branch=master
+.. _BuildStatusImaGen: https://travis-ci.org/ioam/imagen
+
+.. |BuildStatusLancet| image:: https://travis-ci.org/ioam/lancet.svg?branch=master
+.. _BuildStatusLancet: https://travis-ci.org/ioam/lancet
