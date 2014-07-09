@@ -1,4 +1,6 @@
-Welcome to the Topographica Wiki! You should start by reading these notes about `using this Wiki and Github Issues <https://github.com/ioam/topographica/wiki/Wiki-and-Issues>`_ before creating any new Wiki pages!
+Welcome to the Topographica Wiki!
+
+You should start by reading these notes about `using this Wiki and Github Issues <https://github.com/ioam/topographica/wiki/Wiki-and-Issues>`_ before creating any new Wiki pages!
 
 Status
 ======
@@ -12,6 +14,10 @@ DataViews (`docs <http://ioam.github.io/dataviews/>`_, `repo <https://github.com
 Imagen (`docs <http://ioam.github.io/imagen/>`_, `repo <https://github.com/ioam/imagen>`_): |BuildStatusImagen|_
 
 Lancet (`docs <http://ioam.github.io/lancet/>`_, `repo <https://github.com/ioam/lancet>`_): |BuildStatusLancet|_
+
+FeatureMapper (`docs <http://ioam.github.io/featuremapper/>`_, `repo <https://github.com/ioam/featuremapper>`_)
+
+Topographica (`docs <http://topographica.org>`_, `repo <https://github.com/ioam/topographica>`_)
 
 General
 =======
