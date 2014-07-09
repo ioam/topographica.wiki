@@ -1,0 +1,8 @@
+Archival format
+===============
+
+We need to define an archival snapshot saving format.
+
+`HDF5pickle <http://pav.iki.fi/software/hdf5pickle/>`_ - Create easily interoperable representations of Python objects in HDF5 files.
+
+* First mentioned in `this issue <https://github.com/ioam/topographica/issues/426>`_
