@@ -2,7 +2,7 @@ Welcome to the Topographica Wiki!
 `Home <https://github.com/ioam/topographica/wiki>`_
 
 
-`GitHub Issues and the Wiki <>`_
+`Using this Wiki and Github Issues <https://github.com/ioam/topographica/wiki/Wiki-and-Issues>`_
 
 General
 =======
