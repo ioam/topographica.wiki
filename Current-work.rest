@@ -105,6 +105,8 @@ Add a section about plotting 'Orientation tuning fullfield' tuning
 curves. CB: would the tutorial benefit from being split up a little
 more? Maybe it's getting daunting?
 
+* **NOW A NOTEBOOK. OUTDATED?**
+
 ConnectionField tests
 ^^^^^^^^^^^^^^^^^^^^^
 
@@ -145,6 +147,8 @@ test that shows sim.time() can't be float
 test for recent run() problems - to catch problems with other future
 number types
 
+* **WHAT IS THIS ABOUT EXACTLY?**
+
 2006/11/09 (JA): optimizations from c++
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -177,6 +181,9 @@ defaults to something like lambda:0; the gui could set to
 topo.sim.time. Rather than having a default of topo.sim.time in
 places that don't know about simulations. In parameterclasses?
 
+
+* **OUTDATED - IMPLEMENTED AS ``param.Time``** 
+
 2007/12/23: who's tracking the results of...
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -194,10 +201,15 @@ sheets, etc., with both types of non-squareness...and we also need
 to test whatever map measurement that we can (e.g. or maps). Could
 also add coverage testing, e.g. using `figleaf`_ or `coverage.py`_.
 
+* **USING COVERALLS FOR PARAM UNIT TESTS**
+
 2007/02/26: consider an alternative debugger
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 http://www.digitalpeers.com/pythondebugger/.
+
+* **OUTDATED - DEAD LINK**
+
 
 2005/01/01: components from external packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -205,6 +217,8 @@ http://www.digitalpeers.com/pythondebugger/.
 Could consider using or taking components from: SciPy,
 ScientificPython, Chaco, Pyro (the robotics package), g, logger
 (instead of our custom messaging functions).
+
+* **OUTDATED - NO LONGER BUILDING EXTERNAL, USING PYTHON LOGGING**
 
 2007/02/23: which version of libraries is numpy using?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -266,10 +280,15 @@ Ongoing work
 
 Optional packages (e.g. mlabwrap, pyaudio) on Windows and OS X.
 
+* **OUTDATED**
+
 2006/02/23 (all): Making more things be Parameters
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 And writing doc strings at the same time.
+
+* **TOO GENERAL!**
+
 
 2006/02/23 (all): ensuring classes are declared abstract if they are abstract
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -284,6 +303,8 @@ Constant into topo/patterns/, and so on).
 Improving both, plus eliminating ALERTs. Could use Sphinx instead of
 epydoc for Reference Manual; apparently searchable.
 
+* **OUTDATED - NOW USING SPHINX**
+
 2007/03/14: building scipy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -291,6 +312,8 @@ how to build scipy without requiring any of the external linear
 algebra libraries, etc? Then scipy would at least build easily, and
 users could install the optimized versions if they wished.
 Investigate garnumpy.
+
+* **OUTDATED - NO LONGER BUILDING SCIPY**
 
 2007/07/24 (JB): Matlab Toolbox for Dimensionality Reduction
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -303,6 +326,9 @@ available on the Web. http://www.cs.unimaas.nl/l.vandermaaten/dr CB:
 or consider a python/numpy alternative? E.g.
 http://mdp-toolkit.sourceforge.net/
 
+* **OUTDATED - FIRST LINK IS DEAD, SECOND LINK MENTIONED** `HERE <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
+
+
 2007/07/24 (JB): Digital Embryo Workshop
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -313,3 +339,5 @@ http://www.psych.ndsu.nodak.edu/brady/downloads.html
 
 .. _figleaf: http://darcs.idyll.org/~t/projects/figleaf/doc/
 .. _coverage.py: http://nedbatchelder.com/code/modules/rees-coverage.html
+
+* **OUTDATED - DEAD LINK**
