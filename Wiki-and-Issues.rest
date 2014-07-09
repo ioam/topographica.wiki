@@ -15,7 +15,7 @@ keeping track of things to do for IOAM projects:
    
 3. Topographica.org's manual list of big `Future Work <https://github.com/ioam/topographica/wiki/Future-Work>`_. tasks (mostly outdated).
 
-   **JL Suggestion**: This page is very generic/general. Can't it be renamed to 'Contribute' as it is mostly suggesting how people could contribute to Topographica? In other words, this page isn't really for existing developers!
+   **JL Suggestion**: This page is very generic/general. Can't it be renamed to 'Contribute' and left alone as it is mostly suggesting how people could contribute to Topographica? In other words, this page isn't really for existing developers!
    
 4. Topographica.org's manual list of detailed `Current tasks <https://github.com/ioam/topographica/wiki/Current-work>`_ (mostly outdated),
    
