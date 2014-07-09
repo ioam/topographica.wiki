@@ -53,6 +53,8 @@ Developer
 Future Work
 ===========
 
+`The old 'Future work' page <https://github.com/ioam/topographica/wiki/Future-Work>`_
+
 `Define an archival snapshot saving format <https://github.com/ioam/topographica/wiki/Archival-format>`_
 
 SF Issues
