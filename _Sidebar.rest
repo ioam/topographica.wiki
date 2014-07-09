@@ -1,7 +1,9 @@
-`Home <https://github.com/ioam/topographica/wiki>`_
-
 General
 =======
+
+`Home <https://github.com/ioam/topographica/wiki>`_
+
+`Using the Wiki and Github Issues <https://github.com/ioam/topographica/wiki/Wiki-and-Issues>`_
 
 `Installing the Latest Version <https://github.com/ioam/topographica/wiki/Installing-the-Latest-Version>`_
 
