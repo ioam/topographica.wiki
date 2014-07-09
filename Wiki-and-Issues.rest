@@ -13,9 +13,9 @@ keeping track of things to do for IOAM projects:
    
 2. `Old sf.net issues converted to GitHub issues <https://github.com/sf-issues?tab=activity>`_ (also a mix)
    
-3. Topographica.org's manual list of big Future Work tasks (mostly outdated), ported to `this wiki page <https://github.com/ioam/topographica/wiki/Future-Work>`_.
+3. Topographica.org's manual list of big `Future Work <https://github.com/ioam/topographica/wiki/Future-Work>`_. tasks (mostly outdated).
    
-4. `Topographica.org's manual list of detailed tasks (mostly outdated), ported to `this wiki page <https://github.com/ioam/topographica/wiki/Current-work>`_
+4. Topographica.org's manual list of `detailed tasks <https://github.com/ioam/topographica/wiki/Current-work>`_ (mostly outdated),
    
 5. Items mentioned on project wikis e.g. `Topographica's wiki <https://github.com/ioam/topographica/wiki>`_
    
