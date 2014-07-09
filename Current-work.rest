@@ -105,7 +105,7 @@ Add a section about plotting 'Orientation tuning fullfield' tuning
 curves. CB: would the tutorial benefit from being split up a little
 more? Maybe it's getting daunting?
 
-* **NOW A NOTEBOOK. OUTDATED?**
+* **NOW A NOTEBOOK  - OUTDATED?**
 
 ConnectionField tests
 ^^^^^^^^^^^^^^^^^^^^^
