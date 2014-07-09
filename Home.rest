@@ -5,13 +5,13 @@ Status
 
 `Buildbot waterfall view <http://doozy.inf.ed.ac.uk:8010/waterfall>`_
 
-Param: |BuildStatusParam|_ |PyPIVersionParam|_
+Param (`docs <http://ioam.github.io/param/>`_, `repo <https://github.com/ioam/param>`_) : |BuildStatusParam|_ |PyPIVersionParam|_
 
-DataViews: |BuildStatusDataViews|_
+DataViews (`docs <http://ioam.github.io/dataviews/>`_, `repo <https://github.com/ioam/dataviews>`_): |BuildStatusDataViews|_
 
-Imagen: |BuildStatusImagen|_
+Imagen (`docs <http://ioam.github.io/imagen/>`_, `repo <https://github.com/ioam/imagen>`_): |BuildStatusImagen|_
 
-Lancet: |BuildStatusLancet|_
+Lancet (`docs <http://ioam.github.io/lancet/>`_, `repo <https://github.com/ioam/lancet>`_): |BuildStatusLancet|_
 
 General
 =======
