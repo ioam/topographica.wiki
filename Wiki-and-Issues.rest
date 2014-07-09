@@ -1,7 +1,7 @@
-About
-=====
+Wiki and Issues
+================
 
-This page provides instructions for how we want to use GitHub Issues and this Wiki.
+This page provides instructions for how we want to use this Wiki and GitHub Issues.
 
 Current Situation
 -----------------
@@ -27,8 +27,8 @@ keeping track of things to do for IOAM projects:
 Obviously, that's a mess, and is only for historial reasons, not
 because anyone ever thought this was a good way to do things.
 
-Plan for GitHub Issues and Wiki
--------------------------------
+Plan for this Wiki and GitHub Issues
+------------------------------------
 
 To restore sanity, we decided to keep only 1 and 5, with everything
 sorted as:
