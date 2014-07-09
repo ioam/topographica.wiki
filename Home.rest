@@ -1,5 +1,9 @@
 Welcome to the Topographica Wiki! You should start by reading these notes about `using this Wiki and Github Issues <https://github.com/ioam/topographica/wiki/Wiki-and-Issues>`_ before creating any new Wiki pages!
 
+Status
+======
+
+Param: |BuildStatus|_ |PyPIVersion|_
 
 General
 =======
@@ -46,3 +50,14 @@ Stubs
 =====
 
 `Cython tutorial (WIP) <https://github.com/ioam/topographica/wiki/Cython-tutorial>`_
+
+
+
+
+.. Restructured text definitions
+
+.. |BuildStatus| image:: https://travis-ci.org/ioam/param.svg?branch=master
+.. _BuildStatus: https://travis-ci.org/ioam/param
+
+.. |PyPIVersion| image:: http://img.shields.io/pypi/v/param.svg
+.. _PyPIVersion: https://pypi.python.org/pypi/param
