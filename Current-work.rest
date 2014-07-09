@@ -208,7 +208,7 @@ also add coverage testing, e.g. using `figleaf`_ or `coverage.py`_.
 
 http://www.digitalpeers.com/pythondebugger/.
 
-* **OUTDATED - DEAD LINK**
+* **OUTDATED - DEAD LINK. RECOMMEND IPDB.**
 
 
 2005/01/01: components from external packages
