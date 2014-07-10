@@ -9,4 +9,6 @@ General notes relating to IPython and IPython Notebook as relates to Topographic
 
 * HTML sanitization had to be disabled to allow SVG in Markdown cells as discussed `in this issue <https://github.com/ipython/ipython/issues/5532>`_ .
 
+* Example of hooking into the import system to `allow notebooks to be imported <http://nbviewer.ipython.org/gist/anonymous/6011986>`_.
+
 
