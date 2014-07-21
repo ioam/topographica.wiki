@@ -1,4 +1,1 @@
-Cython tutorial
----------------
-
 This is a stub for a proper Cython tutorial (to move to the Developer Manual someday)
