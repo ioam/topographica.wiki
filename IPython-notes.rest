@@ -1,6 +1,3 @@
-IPython notes
---------------
-
 General notes relating to IPython and IPython Notebook as relates to Topographica.
 
 * Running notebook automatically from the commandline (using ``nbconvert``) is discussed in `this PR <https://github.com/ipython/ipython/pull/5639>`_.
