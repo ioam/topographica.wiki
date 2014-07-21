@@ -13,3 +13,10 @@
    1) Properties must always have string values, which would need to be documented. The drawback with this fix   is that things like ``channel=properties['SF']`` if 'SF' in properties else 1 would become more slightly more  complicated, i.e. ``channel=int(properties['SF'][2:]) if 'SF' in properties else 1``. However, it would have the advantage that we could stick to the current naming convention.
 
    2) The simplest solution would be changing ``name+=prop`` to ``name+=str(prop)``. However, then SF sheets would be called LGNOn1, LGNOn2 and so forth. As long as there is only SF, this is fine. However additional "integer-"properties would make it harder to distinguish which sheet is meant, at least from the sheet name. Internally, everything would be still nice because the properties can always be accessed.
+
+The indefinite future
+----------------------
+
+* Functionality to inspect the structure of ``SheetSpec`` and ``ProjectionSpec`` objects to check the network has one fully connected component.
+
+* Render a ``Model`` instance as a model diagram (functionality currently only offered by the Model Editor)
