@@ -1,6 +1,6 @@
-Submodel machinery and improvements
------------------------------------
 
 * ``Sheet`` objects should also have properties.
 
-* 
+* Models need a sensible ``__repr__``
+
+* Warn if matchcondition defined (AND NOT NONE) and NO projections created (for that condition)
