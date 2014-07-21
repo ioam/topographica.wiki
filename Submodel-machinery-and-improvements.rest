@@ -1,0 +1,6 @@
+Submodel machinery and improvements
+-----------------------------------
+
+* ``Sheet`` objects should also have properties.
+
+* 
