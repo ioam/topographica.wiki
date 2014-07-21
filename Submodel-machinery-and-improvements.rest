@@ -4,7 +4,7 @@
 
 * Warn if matchcondition defined (and not None) and no projections were created (for that condition)
 
-* Tobias made the following comment in issue `#573 <https://github.com/ioam/topographica/issues/573>`_ :
+* Tobias made the following comment in issue `#573 <https://github.com/ioam/topographica/issues/573>`_ : 
 
    The current implementation does not work with SheetSpec properties which have non-string values, as ``name+=prop`` fails (name is a string). This is currently the case for spatial frequency sheets.
 
@@ -13,6 +13,10 @@
    1) Properties must always have string values, which would need to be documented. The drawback with this fix   is that things like ``channel=properties['SF']`` if 'SF' in properties else 1 would become more slightly more  complicated, i.e. ``channel=int(properties['SF'][2:]) if 'SF' in properties else 1``. However, it would have the advantage that we could stick to the current naming convention.
 
    2) The simplest solution would be changing ``name+=prop`` to ``name+=str(prop)``. However, then SF sheets would be called LGNOn1, LGNOn2 and so forth. As long as there is only SF, this is fine. However additional "integer-"properties would make it harder to distinguish which sheet is meant, at least from the sheet name. Internally, everything would be still nice because the properties can always be accessed.
+
+* Jim made this comment about the attribute access being over-specified in  `#573 <https://github.com/ioam/topographica/issues/573>`_ :
+
+   Right. I wouldn't want to enforce globally unique projection names, but note that incoming projections are guaranteed to have unique names for a given target sheet, so in principle  ``gcal.projections.V1.LGNOn.LGNOnAfferent`` could be done as ``gcal.projections.V1.LGNOnAfferent``. In practice there may be some other reason to have LGNOn explicitly, which is fine if so.
 
 The distant future
 ------------------
