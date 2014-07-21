@@ -1,6 +1,3 @@
-Wiki and Issues
-================
-
 This page provides instructions for how we want to use this Wiki and GitHub Issues.
 
 Current Situation
