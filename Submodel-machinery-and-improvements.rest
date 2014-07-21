@@ -14,8 +14,8 @@
 
    2) The simplest solution would be changing ``name+=prop`` to ``name+=str(prop)``. However, then SF sheets would be called LGNOn1, LGNOn2 and so forth. As long as there is only SF, this is fine. However additional "integer-"properties would make it harder to distinguish which sheet is meant, at least from the sheet name. Internally, everything would be still nice because the properties can always be accessed.
 
-The indefinite future
-----------------------
+The distant future
+------------------
 
 * Functionality to inspect the structure of ``SheetSpec`` and ``ProjectionSpec`` objects to check the network has one fully connected component.
 
