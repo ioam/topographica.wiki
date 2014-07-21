@@ -4,7 +4,7 @@
 
 * Warn if matchcondition defined (and not None) and no projections were created (for that condition)
 
-* Tobias made the following comment in issue #573 :
+* Tobias made the following comment in issue `#573 <https://github.com/ioam/topographica/issues/573>`_ :
 
    The current implementation does not work with SheetSpec properties which have non-string values, as ``name+=prop`` fails (name is a string). This is currently the case for spatial frequency sheets.
 
