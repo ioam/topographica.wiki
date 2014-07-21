@@ -1,6 +1,15 @@
-
 * ``Sheet`` objects should also have properties.
 
 * Models need a sensible ``__repr__``
 
-* Warn if matchcondition defined (AND NOT NONE) and NO projections created (for that condition)
+* Warn if matchcondition defined (and not None) and no projections were created (for that condition)
+
+* Tobias made the following comment in issue #573 :
+
+   The current implementation does not work with SheetSpec properties which have non-string values, as ``name+=prop`` fails (name is a string). This is currently the case for spatial frequency sheets.
+
+   There are two ways to fix this:
+
+   1) Properties must always have string values, which would need to be documented. The drawback with this fix   is that things like ``channel=properties['SF']`` if 'SF' in properties else 1 would become more slightly more  complicated, i.e. ``channel=int(properties['SF'][2:]) if 'SF' in properties else 1``. However, it would have the advantage that we could stick to the current naming convention.
+
+   2) The simplest solution would be changing ``name+=prop`` to ``name+=str(prop)``. However, then SF sheets would be called LGNOn1, LGNOn2 and so forth. As long as there is only SF, this is fine. However additional "integer-"properties would make it harder to distinguish which sheet is meant, at least from the sheet name. Internally, everything would be still nice because the properties can always be accessed.
