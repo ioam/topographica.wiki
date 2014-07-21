@@ -50,7 +50,7 @@ Developer
 
 `Libraries of interest <https://github.com/ioam/topographica/wiki/Libraries-of-interest>`_
 
-`Submodel machinery <https://github.com/ioam/topographica/wiki/Submodel-machinery-and-improvements>`
+`Submodel machinery <https://github.com/ioam/topographica/wiki/Submodel-machinery-and-improvements>`_
 
 Future Work
 ===========
