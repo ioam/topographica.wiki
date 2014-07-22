@@ -27,6 +27,8 @@ Developer
 
 `IPython Notes <https://github.com/ioam/topographica/wiki/IPython-notes>`_
 
+`Submodel machinery <https://github.com/ioam/topographica/wiki/Submodel-machinery-and-improvements>`_
+
 General
 =======
 
