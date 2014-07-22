@@ -1,5 +1,4 @@
 
-
 Suggested future of ty files
 ----------------------------
 
@@ -10,6 +9,8 @@ Suggested future of ty files
 * Proposal: Make topo.sim callable, use ``topo.sim()`` to instantiate the model (obviously an error will be generated if the model is not specified).
 
 * Proposal: Calling ``topo.sim.run`` will automatically instantiate the model if it has not done so already.
+
+* Proposal: For compatibility with old ty files, there needs to be checks if the model has been instantiated directly by some other means.
 
 * Hopefully this system would allow Lancet / run_batch to look at the model object before any instantiation happens.
 
