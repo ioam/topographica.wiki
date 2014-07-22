@@ -1,3 +1,21 @@
+
+
+Suggested future of ty files
+----------------------------
+
+* Right now ty files still instantiate everything (expensive) without offering a chance for anything else to look at the model parameters cheaply (e.g. Lancet checking parameters).
+
+* Proposal: the ty file should *not* call the model object to instantiate the model. Instead, it should 'install' the model on ``topo.sim.model``.
+
+* Proposal: Make topo.sim callable, use ``topo.sim()`` to instantiate the model (obviously an error will be generated if the model is not specified).
+
+* Proposal: Calling ``topo.sim.run`` will automatically instantiate the model if it has not done so already.
+
+* Hopefully this system would allow Lancet / run_batch to look at the model object before any instantiation happens.
+
+Miscellaneous fixes
+-------------------
+
 * ``Sheet`` objects should also have properties.
 
 * Models need a sensible ``__repr__``
