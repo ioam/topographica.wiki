@@ -29,6 +29,8 @@ Developer
 
 `Submodel machinery <https://github.com/ioam/topographica/wiki/Submodel-machinery-and-improvements>`_
 
+`Python version support <https://github.com/ioam/topographica/wiki/Python-version-support>`_
+
 General
 =======
 
