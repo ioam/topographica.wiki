@@ -20,6 +20,9 @@ Miscellaneous fixes
 
    2) The simplest solution would be changing ``name+=prop`` to ``name+=str(prop)``. However, then SF sheets would be called LGNOn1, LGNOn2 and so forth. As long as there is only SF, this is fine. However additional "integer-"properties would make it harder to distinguish which sheet is meant, at least from the sheet name. Internally, everything would be still nice because the properties can always be accessed.
 
+
+Is this issue resolved now?
+
 The distant future
 ------------------
 
