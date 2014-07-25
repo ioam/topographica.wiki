@@ -44,7 +44,6 @@ What we think will be required
 * A sheet may be a member of one or more 'sheet groups' (or none at all). These groups would then act as 'src' and 'dest' in a call to ``topo.sim.connect``. There would be a method to specify the projection parameters for connections to a particular group.
 
 * Two (or more!) 'passes' to propagate information between components:
-
    1) A forwards pass so that (for example) the retina can tell the LGN how it has been configured (e.g how many generator sheets are present). This would happen with the suggested '>>'operator. 
    2) A backwards pass to propagate bounds from the final cortical area to the earlier sheets. This has to wait for the whole model to be defined. Right now the lack of a well-defined mechanism to
 propagate bounds properly between components is a big reason everything is so entangled. 
