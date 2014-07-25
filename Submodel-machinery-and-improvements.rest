@@ -6,8 +6,6 @@ Lancet integration
 Miscellaneous fixes
 -------------------
 
-* ``Sheet`` objects should also have properties.
-
 * Warn if matchcondition defined (and not None) and no projections were created (for that condition)
 
 * Tobias made the following comment in issue `#573 <https://github.com/ioam/topographica/issues/573>`_ : 
