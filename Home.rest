@@ -19,6 +19,8 @@ FeatureMapper (`docs <http://ioam.github.io/featuremapper/>`_, `repo <https://gi
 
 Topographica (`docs <http://topographica.org>`_, `repo <https://github.com/ioam/topographica>`_)
 
+Topographica Jenkins : |BuildStatusJenkins|_
+
 General
 =======
 
@@ -90,3 +92,6 @@ Stubs
 
 .. |BuildStatusLancet| image:: https://travis-ci.org/ioam/lancet.svg?branch=master
 .. _BuildStatusLancet: https://travis-ci.org/ioam/lancet
+
+.. |BuildStatusJenkins| image:: http://img.shields.io/jenkins/s/https/qa.nest-initiative.org/topographica-test.svg
+.. _BuildStatusJenkins: https://qa.nest-initiative.org/job/topographica-test/
